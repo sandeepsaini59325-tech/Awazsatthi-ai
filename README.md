@@ -1,0 +1,2 @@
+# Awazsatthi-ai
+scalar.ai
